@@ -1,12 +1,15 @@
-# T_cruzi_comparative_genomics
+# T. cruzi comparative genomics
 The R scripts here provide the documentation of annotations unification for T. cruzi genomes.
+
+These analyses are described in our paper:
+_Comparative functional genomics and metabolic network reconstruction of Trypanosoma cruzi strains suggests differences in infectivity among discrete typing units based on multicopy gene families_
 
 __Overview__
 1. Import and concatenate annotations from multiple sources
 2. Build search lists from terms found in these annotations
-3. First association of orthologous clusters with MGF annotations
+3. Associate of orthologous clusters with MGF annotations (at least 1 target annotation)
 4. Identify orthologous groups with a majority non-target annotations
-5. Final selection of orthologous groups per mgf category, refined to majority annotation
+5. Final selection of orthologous groups per mgf category, refined to majority annotation (>50% target annotation)
 
 __Required inputs:__
 - Genomes metadata
