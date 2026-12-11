@@ -1,5 +1,5 @@
 # T. cruzi comparative genomics
-The R scripts here provide the documentation of annotations unification for T. cruzi genomes.
+The R scripts here describe unification of annotations for T. cruzi genomes.
 
 These analyses are described in our paper:
 _Comparative functional genomics and metabolic network reconstruction of Trypanosoma cruzi strains suggests differences in infectivity among discrete typing units based on multicopy gene families._
