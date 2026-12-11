@@ -18,4 +18,4 @@ __Required inputs:__
 
 __Exported outputs:__
 - Study-specific search terms
-- Tallies per genome of each family
+- Tallies of each family per genome
