@@ -2,11 +2,10 @@
 # 2025
 
 ### Build search lists from terms found in these annotations
-library(tidyverse)
-library(xlsx)
-
-analysis_dir <- "~/Dropbox/Tcruzi_Tulane/analysis_mgf_MS/"
-setwd(analysis_dir)
+## Setup ----
+library(tidyverse); packageVersion("tidyverse") # [1] ‘2.0.0’
+library(xlsx); packageVersion("xlsx") # [1] ‘0.6.5’
+setwd(getwd())
 
 # load data
 load(file = "Rdata/gene_rough_annots.Rdata")

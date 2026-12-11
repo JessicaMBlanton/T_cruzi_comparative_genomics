@@ -3,10 +3,9 @@
 
 ### Import and concatenate annotations from multiple sources
  
-library(tidyverse)
-
-analysis_dir <- "~/Dropbox/Tcruzi_Tulane/analysis_mgf_MS/"
-setwd(analysis_dir)
+## Setup ----
+library(tidyverse); packageVersion("tidyverse") # [1] ‘2.0.0’
+setwd(getwd())
 
 # Load genome metadata and exclude select genomes
 genome_metadata <- read.table(file = "input/Tcruzi_genomes.txt", header = T, sep = "\t")
@@ -44,6 +43,6 @@ gene_rough_annots[complete.cases(gene_rough_annots$pfam_name), "annotation"] <-
 gene_rough_annots[complete.cases(gene_rough_annots$MA_annot), "annotation"] <- 
   apply( gene_rough_annots[complete.cases(gene_rough_annots$MA_annot), c("annotation","MA_annot") ] , 1 , paste , collapse = ";MA=")
 
-dim(gene_rough_annots) # 646935      7
+dim(gene_rough_annots) # 646935      8
 
 save(gene_rough_annots,file = "Rdata/gene_rough_annots.Rdata")

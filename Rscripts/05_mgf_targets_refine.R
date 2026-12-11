@@ -1,14 +1,12 @@
 # Jessica Blanton
 # 2025
 
-# Final selection of orthologous groups per mgf category
+### Final selection of orthologous groups per mgf category
 # Refined to majority annotation
 
-library(tidyverse)
-
 ## Setup ----
-analysis_dir <- "~/Dropbox/Tcruzi_Tulane/analysis_mgf_MS/"
-setwd(analysis_dir)
+library(tidyverse); packageVersion("tidyverse") # [1] ‘2.0.0’
+setwd(getwd())
 
 # Load data
 load(file = "Rdata/gene_rough_annots.Rdata")

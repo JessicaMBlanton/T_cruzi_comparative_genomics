@@ -1,13 +1,11 @@
 # Jessica Blanton
 # 2025
 
-## Identify orthologous groups with a majority non-target annotations
+### Identify orthologous groups with a majority non-target annotations
 
-analysis_dir <- "~/Dropbox/Tcruzi_Tulane/analysis_mgf_MS/"
-setwd(analysis_dir)
-
-library(magrittr)
-library(tidyverse)
+## Setup ----
+library(tidyverse); packageVersion("tidyverse") # [1] ‘2.0.0’
+setwd(getwd())
 
 # Load data
 load(file = "Rdata/gene_rough_annots.Rdata")

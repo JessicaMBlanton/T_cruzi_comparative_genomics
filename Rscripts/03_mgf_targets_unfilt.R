@@ -3,12 +3,9 @@
 
 ### First association of orthologous clusters with MGF annotations
 
-library(tidyverse)
-
 ## Setup ----
-
-analysis_dir <- "~/Dropbox/Tcruzi_Tulane/analysis_mgf_MS/"
-setwd(analysis_dir)
+library(tidyverse); packageVersion("tidyverse") # [1] ‘2.0.0’
+setwd(getwd())
 
 # Load annotations data
 load(file = "Rdata/gene_rough_annots.Rdata")
