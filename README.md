@@ -18,6 +18,7 @@ __Required inputs:__
 - Pfam results
 - MASP algorithm results
 - Target gene family categories
+- Orthologous clusters from OrthoFinder - both gene counts and gene names
 
 __Exported outputs:__
 - Study-specific search terms
