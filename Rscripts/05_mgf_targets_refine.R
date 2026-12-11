@@ -1,4 +1,9 @@
-# rm(list = ls())
+# Jessica Blanton
+# 2025
+
+# Final selection of orthologous groups per mgf category
+# Refined to majority annotation
+
 library(tidyverse)
 
 ## Setup ----
@@ -157,6 +162,9 @@ mgf_annot_ct <- cbind(annot,mgf_nlg_ct_t)
 names(mgf_annot_ct) <- gsub("^X","",names(mgf_annot_ct))
 # mgf_nlg_annot_ct$annot%>%data.frame()
 
+dim(mgf_annot_ct)
+# [1] 24 36
+
 # Save/Export count table
 save(mgf_annot_ct,file = "Rdata/mgf_annot_ct.Rdata")
 
@@ -164,7 +172,6 @@ save(mgf_annot_ct,file = "Rdata/mgf_annot_ct.Rdata")
 
 write_tsv(mgf_annot_ct,file =
             paste0("export_tables/multigene_cts_",format(Sys.time(),"%m%d%y"),".tsv"))
-
 
 
 
