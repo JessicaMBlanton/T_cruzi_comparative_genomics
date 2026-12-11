@@ -2,7 +2,7 @@
 The R scripts here provide the documentation of annotations unification for T. cruzi genomes.
 
 These analyses are described in our paper:
-_Comparative functional genomics and metabolic network reconstruction of Trypanosoma cruzi strains suggests differences in infectivity among discrete typing units based on multicopy gene families_
+_Comparative functional genomics and metabolic network reconstruction of Trypanosoma cruzi strains suggests differences in infectivity among discrete typing units based on multicopy gene families._
 
 __Overview__
 1. Import and concatenate annotations from multiple sources
